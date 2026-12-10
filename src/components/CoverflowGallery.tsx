@@ -3,10 +3,35 @@
 import { useState, useEffect, useCallback } from "react";
 import Image from "next/image";
 
-const galleryImages = [
+const galleryImages: {
+  src: string;
+  alt: string;
+  imgStyle?: React.CSSProperties;
+  bg?: string;
+}[] = [
   {
     src: "/hackeurope.jpg",
     alt: "Hackeurope Grand Winner",
+  },
+  {
+    src: "/30U30.jpg",
+    alt: "Ireland's 30 under 30",
+    // Zoomed out: show the full "30 UNDER 30" text and the left of the photo.
+    // The gap below is filled with the carpet colour so it blends in.
+    imgStyle: { height: "87%", width: "auto", maxWidth: "none", objectFit: "fill" },
+    bg: "#9b4038",
+  },
+  {
+    src: "/google-eu-hq-10k.jpg",
+    alt: "Won €10k at Google EU headquarters",
+  },
+  {
+    src: "/ruleofthumb.jpg",
+    alt: "Founded a clothing brand, ruleofthumb.ie",
+  },
+  {
+    src: "/callcrew-exhibition.jpg",
+    alt: "First exhibition with CallCrew",
   },
   {
     src: "/YC voice ai event.JPG",
@@ -23,10 +48,6 @@ const galleryImages = [
   {
     src: "/cloudflare ceo.JPG",
     alt: "Meeting with Matthew Prince, Cloudflare CEO",
-  },
-  {
-    src: "/web summit ceo paddy cosgrave.png",
-    alt: "Chilling with Paddy Cosgrave",
   },
   {
     src: "/Working  with Imogen Heap.jpg",
@@ -169,7 +190,7 @@ export default function CoverflowGallery() {
               <div
                 key={index}
                 className="coverflow-item"
-                style={getItemStyle(index)}
+                style={{ ...getItemStyle(index), background: image.bg }}
                 onClick={() => setActiveIndex(index)}
                 onKeyDown={(e) => {
                   if (e.key === "Enter" || e.key === " ") setActiveIndex(index);
@@ -183,6 +204,7 @@ export default function CoverflowGallery() {
                   width={220}
                   height={220}
                   className="w-full h-full object-cover"
+                  style={image.imgStyle}
                   loading={index === activeIndex ? "eager" : "lazy"}
                 />
               </div>
