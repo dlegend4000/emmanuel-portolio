@@ -9,6 +9,41 @@ export interface BlogPost {
   
   export const blogPosts: BlogPost[] = [
     {
+      title: "I Spent Too Long in the Future",
+      date: "2026-12-10",
+      slug: "i-spent-too-long-in-the-future",
+      tags: ["REFLECTION", "STARTUPS", "AI"],
+      summary: "For most of this year, I wasn't really here. I was in the future. Now I spend three days a week in customer offices.",
+      content: `
+        It's Thursday morning and I'm sitting at a spare desk in a customer's office.
+        Ten or so admin staff around me. Nobody is talking about AGI, data centers or Nvidia chips.
+        Even as a tech enthusiast, it's refreshing.
+        Because for most of this year, I wasn't really here. I was in the future.
+
+        ** Life in the Future **
+        All founders building in AI right now get pulled to the future. When a new model drops and you start asking yourself: What does this lead to in the next two years? Five? What will survive? What won't?
+        I spent months in the future. Whiteboards and late night walks talking to myself. If the full potential of what AI promises gets into the hands of the vast majority, what does it mean for builders like me? What does it mean for the users? A storm is coming. That much is clear from the future. How do I position CallCrew so that when the storm clears, we stand tall?
+        All of that thinking felt very productive. Well, some of it was.
+        A lot of it was a distraction from being present and in the room with the people who need my help the most today.
+
+        ** Four Camps **
+        I noticed 4 different camps in the future:
+        The first set of campers tell us that SaaS is going to zero. If anyone can describe the software they want and an agent builds it in an afternoon, why pay a monthly fee for someone else's? Everyone will prompt what they need. Every moat becomes a weekend project.
+        The second camp are enemies of the first. They tell us if AI makes software cheaper to build, there'll be far more of it, and the winners are whoever owns distribution, data and trust. The code was never the moat.
+        The third camp preaches the death of dashboards. Everything will become an agent. You just say what you want and it goes and does it.
+        The fourth camp is the most zen in the group. They just tell us to calm down. They say adoption is slower than capability and that is how it has always been. The fact AI might be able to run whole businesses tomorrow does not mean that's when the switch happens. Trust and habits take time.
+        Now you probably read all four and some part of you agreed and disagreed to an extent with all four. If so, I am you. But I have chosen a camp for now.
+
+        ** My Camp **
+        With CallCrew, I chose to serve the electricians, plumbers and solar installers of this world. They want to work. They want to make more money. That's it.
+        None of them get excited about going back and forth with a chatbox, prompting their way to the perfect software and then keeping it running. They don't want to build the tool. They want what the tool gets them.
+        They want the phone answered, the job booked, the customer happy, the invoice paid.
+        Some of those camps assume everyone wants to become a builder. Most people just want things to work reliably without much thought into the how.
+        I went back to the office. Not the CallCrew office. Theirs.
+        Now I spend at least three days a week working from customer offices. I watch someone copy the same address into three different systems and I feel it in my chest. The feedback loop is instant. I've never felt closer to product-market fit than I do right now.
+      `,
+    },
+    {
       title: "Tell Me The Truth",
       date: "2026-02-28",
       slug: "tell-me-the-truth",
